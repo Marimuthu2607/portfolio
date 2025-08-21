@@ -1,0 +1,80 @@
+:root {
+  --sky: #0ea5e9;
+  --sky-light: #e0f2fe;
+  --text: #0f172a;
+  --muted: #475569;
+  --bg: #ffffff;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Segoe UI', sans-serif; color:var(--text); background:var(--bg); line-height:1.6; }
+
+.hero {
+  display:flex; flex-wrap:wrap; align-items:center;
+  padding:4rem 2rem; background:var(--sky-light);
+}
+.hero-content {
+  flex:1; min-width:280px;
+}
+.hero-content h1 {
+  font-size:2.5rem; margin-bottom:0.5rem;
+}
+.hero-content h1 span {
+  color:var(--sky);
+}
+.hero-content p {
+  max-width:500px; margin-bottom:1rem;
+}
+.hero-buttons .btn, .hero-buttons .btn-outline {
+  padding:0.6rem 1.2rem; margin-right:0.5rem; border-radius:6px; text-decoration:none; font-weight:600;
+}
+.btn { background:var(--sky); color:#fff; }
+.btn-outline {
+  border:2px solid var(--sky); color:var(--sky); background:transparent;
+}
+.hero-image img {
+  width:300px; border-radius:10px; border:5px solid var(--sky);
+  margin-left:2rem;
+}
+
+.services {
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+  gap:1rem; padding:2rem;
+}
+.services .card {
+  background:var(--sky); color:#fff; text-align:center;
+  padding:1rem; border-radius:8px; font-weight:600;
+}
+
+.projects {
+  background:var(--sky-light); padding:2rem;
+  text-align:center;
+}
+.projects h2 { color:var(--sky); margin-bottom:1rem; }
+.project-card {
+  background:#fff; padding:1.5rem; border-radius:8px;
+  max-width:600px; margin:auto;
+}
+.muted { color:var(--muted); font-size:0.9rem; }
+
+.timeline {
+  display:grid; grid-template-columns:1fr 1fr 1fr;
+  gap:1rem; padding:2rem;
+}
+.timeline h2 {
+  color:var(--sky); margin-bottom:0.5rem;
+}
+.timeline p span { font-weight:600; display:block; margin-bottom:0.3rem; }
+
+.contact {
+  background:var(--sky-light); padding:2rem; text-align:center;
+}
+.contact h2 { color:var(--sky); margin-bottom:1rem; }
+.contact ul { list-style:none; }
+.contact li { margin:0.5rem 0; }
+.contact a { color:var(--sky); text-decoration:none; }
+
+footer {
+  background:var(--sky); color:#fff; text-align:center;
+  padding:1rem; margin-top:2rem;
+}
